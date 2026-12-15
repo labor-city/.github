@@ -1,13 +1,14 @@
 # labor.city
 
-**Where builders build.**
+**Where games are born.**
 
-labor.city is an interactive pixel art city for developers. Create and customize pixel art buildings that represent your projects, forming a living, collaborative cityscape.
+An independent game development ecosystem. A city of creators, a laboratory for playable worlds.
 
-## Links
+- [The Arcade](https://labor.city/#arcade) — discover playable games.
+- [The Lab](https://labor.city/#lab) — explore concepts and experiments.
+- [The Forge](https://labor.city/#forge) — different engines, endless worlds.
+- [The Commons](https://labor.city/#commons) — a community taking shape.
 
-- [Website](https://labor.city)
-- [City Playground](https://play.labor.city)
-- [RFCs](https://github.com/labor-city/rfcs)
-- [Brand Assets](https://github.com/labor-city/brand)
-- [Awesome labor.city](https://github.com/labor-city/awesome-labor)
+Our first playable world is [Numora](https://labor.city/numora/), a relaxing mathematical puzzle. [Play the web prototype](https://labor.city/numora/play/).
+
+Independent games. Open minds. Endless worlds.
