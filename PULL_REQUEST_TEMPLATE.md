@@ -1,19 +1,11 @@
-## What
+## Purpose
 
-<!-- Brief description of what this PR does -->
+## Changes
 
-## Why
+## Validation evidence
+- [ ] Tests or documented reason not applicable
+- [ ] Accessibility / responsive checks where relevant
+- [ ] No secrets or private product information
+- [ ] Deployment and rollback impact reviewed
 
-<!-- Why is this change needed? Link to issue if applicable -->
-
-## How
-
-<!-- How was this implemented? Any notable design decisions? -->
-
-## Checklist
-
-- [ ] `pnpm lint` passes
-- [ ] `pnpm typecheck` passes
-- [ ] `pnpm test` passes
-- [ ] i18n strings added for PT and EN (if user-facing)
-- [ ] Screenshots attached (if UI changes)
+## Risks and follow-ups
