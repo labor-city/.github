@@ -12,6 +12,7 @@ Labor City is an independent game development ecosystem. A city of creators, a l
 | [The Lab](https://labor.city/#lab) | Concepts and experiments |
 | [The Forge](https://labor.city/#forge) | Engines, tools and engineering |
 | [The Commons](https://labor.city/#commons) | A community taking shape |
+| [The Independents](https://labor.city/independents/) | Curated showcase of independent games |
 
 ## Featured world — Numora
 
@@ -26,10 +27,15 @@ A relaxing mathematical puzzle where numbers become architecture and logic becom
 | Repository | Responsibility |
 | --- | --- |
 | [city](https://github.com/labor-city/city) | Official web platform and playable prototypes |
+| [publisher](https://github.com/labor-city/publisher) | Independent game submission and curation pipeline |
 | [brand](https://github.com/labor-city/brand) | Visual identity and creative assets |
 | [rfcs](https://github.com/labor-city/rfcs) | Cross-project technical proposals and decisions |
 | [awesome-labor](https://github.com/labor-city/awesome-labor) | Curated games, experiments and resources |
 | [.github](https://github.com/labor-city/.github) | Organization profile and engineering standards |
+
+## Labor City Publisher
+
+**Your game. Your vision. Our city.** Already published an independent game? Discover our AI-assisted, pull-request-based publishing process at [Labor City Publisher](https://labor.city/publisher/). The submission pipeline is in preparation; applications are not open yet.
 
 ## In the lab
 
